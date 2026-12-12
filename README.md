@@ -155,7 +155,7 @@ This repository-local pattern applies to skills. MCP configuration remains machi
 | `chat-sdk` | vercel/chat |
 | `orca-computer-use` | stablyai/orca |
 | `context7-mcp` | upstash/context7 |
-| `convex`, `convex-auth`, `convex-create-component`, `convex-migrate`, `convex-optimize`, `convex-quickstart` | get-convex/agent-skills |
+| `convex`, `convex-auth`, `convex-create-component`, `convex-migrate`, `convex-optimize` | get-convex/agent-skills |
 | `creative-director` | nexu-io/open-design |
 | `dogfood` | nousresearch/hermes-agent |
 | `email-best-practices` | resend/email-best-practices |

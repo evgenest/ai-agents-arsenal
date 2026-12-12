@@ -4,6 +4,19 @@ This changelog documents the main historical release milestones of the project.
 
 The entries below were created retroactively from the git history and Claude Code session history to capture what changed from version to version, not just to restate release summaries.
 
+## v6.3.4 - Drop deleted convex-quickstart skill
+
+Release date: 2026-12-12
+
+Tag: `v6.3.4`
+
+Changes since `v6.3.3`:
+- `config/skills.config.ts`: removed `convex-quickstart` from `get-convex/agent-skills`. Upstream deleted the skill from the repo, causing `skills update` to warn and fail in non-interactive runs
+- `README.md`: removed `convex-quickstart` from the `get-convex/agent-skills` row in the skills table
+
+Net effect:
+- Fresh installs and updates no longer reference or fail on the deleted `convex-quickstart` skill. Machines that still have an old local copy need to remove it manually; arsenal does not delete skills removed from the manifest
+
 ## v6.3.3 - orca computer-use skill renamed
 
 Release date: 2026-11-12

@@ -108,7 +108,6 @@ export const skillsConfig = [
       "convex-create-component",
       "convex-migrate",
       "convex-optimize",
-      "convex-quickstart",
     ],
   },
   {
